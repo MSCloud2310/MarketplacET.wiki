@@ -9,3 +9,7 @@
 # Diagrama de componentes
 
 [![Design-Model-Component-Diagram.jpg](https://i.postimg.cc/bvjKNTpf/Design-Model-Component-Diagram.jpg)](https://postimg.cc/HrBS6br6)
+
+# Diagrama de despliegue
+
+[![imagen-2023-03-27-002513090.png](https://i.postimg.cc/63h0LrkR/imagen-2023-03-27-002513090.png)](https://postimg.cc/qhzyp3MM)
