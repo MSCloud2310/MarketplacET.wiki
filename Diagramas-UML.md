@@ -5,3 +5,7 @@
 # Diagrama de clases
 
 [![Diagrama-de-clases-Eco-Turist.jpg](https://i.postimg.cc/s27sTxDs/Diagrama-de-clases-Eco-Turist.jpg)](https://postimg.cc/TydzwRD4)
+
+# Diagrama de componentes
+
+[![Design-Model-Component-Diagram.jpg](https://i.postimg.cc/bvjKNTpf/Design-Model-Component-Diagram.jpg)](https://postimg.cc/HrBS6br6)
