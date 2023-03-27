@@ -13,3 +13,9 @@
 # Diagrama de despliegue
 
 [![imagen-2023-03-27-002513090.png](https://i.postimg.cc/63h0LrkR/imagen-2023-03-27-002513090.png)](https://postimg.cc/qhzyp3MM)
+
+# Diagrama de base de datos
+
+![Modelo](https://user-images.githubusercontent.com/73923877/228041833-ef255d4c-ea84-4cd0-bc40-78a1b000b727.png)
+
+
