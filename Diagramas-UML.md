@@ -19,3 +19,6 @@
 ![Modelo](https://user-images.githubusercontent.com/73923877/228041833-ef255d4c-ea84-4cd0-bc40-78a1b000b727.png)
 
 
+# Updated
+
+![Design Model Deployment Diagram](https://github.com/MSCloud2310/MarketplacET/assets/75964273/a2a6cfcd-9adf-449e-8d45-8898357068e1)
