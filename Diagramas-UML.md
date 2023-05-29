@@ -12,13 +12,8 @@
 
 # Diagrama de despliegue
 
-[![imagen-2023-03-27-002513090.png](https://i.postimg.cc/63h0LrkR/imagen-2023-03-27-002513090.png)](https://postimg.cc/qhzyp3MM)
+![Design Model Deployment Diagram](https://github.com/MSCloud2310/MarketplacET/assets/75964273/a2a6cfcd-9adf-449e-8d45-8898357068e1)
 
 # Diagrama de base de datos
 
 ![Modelo](https://user-images.githubusercontent.com/73923877/228041833-ef255d4c-ea84-4cd0-bc40-78a1b000b727.png)
-
-
-# Updated
-
-![Design Model Deployment Diagram](https://github.com/MSCloud2310/MarketplacET/assets/75964273/a2a6cfcd-9adf-449e-8d45-8898357068e1)
